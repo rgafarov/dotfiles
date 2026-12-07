@@ -49,7 +49,14 @@ require("lazy").setup({
 			end,
 		},
 		{
+			"iamcco/markdown-preview.nvim",
+			cmd = { "MarkdownPreview", "MarkdownPreviewStop", "MarkdownPreviewToggle" },
+			ft = { "markdown" },
+			build = "cd app && npm install",
+		},
+		{
 			"nvim-treesitter/nvim-treesitter",
+			main = "nvim-treesitter.configs",
 			build = ":TSUpdate",
 			opts = {
 				ensure_installed = { "c", "lua", "vim", "vimdoc", "markdown" },
